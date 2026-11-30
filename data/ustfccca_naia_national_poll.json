@@ -1,369 +1,523 @@
 {
   "source": "USTFCCCA NAIA National Coaches Poll",
   "division": "naia",
-  "fetched_at": "2026-11-23T18:11:57.547379+00:00",
+  "fetched_at": "2026-11-30T19:15:57.206116+00:00",
   "genders": {
     "m": {
-      "released": "2026-11-10T17:00:00",
-      "page": "https://web4.ustfccca.org/iz/polls-rankings/collection/17768",
-      "week": 5,
+      "released": "2026-11-23T15:00:00",
+      "page": "https://web4.ustfccca.org/iz/polls-rankings/collection/17769",
+      "week": 99,
       "teams": [
         {
           "rank": 1,
           "name": "Cumberlands (Ky.)",
-          "points": 560.0,
+          "points": 113.0,
           "conference": "Mid-South",
           "region": "Great Lakes"
         },
         {
           "rank": 2,
-          "name": "Madonna (Mich.)",
-          "points": 542.0,
-          "conference": "WHAC",
-          "region": "Great Lakes"
-        },
-        {
-          "rank": 3,
-          "name": "The Master's (Calif.)",
-          "points": 506.0,
-          "conference": "GSAC",
+          "name": "Trinity Western (B.C.)",
+          "points": 192.0,
+          "conference": "Cascade",
           "region": "West"
         },
         {
+          "rank": 3,
+          "name": "Milligan (Tenn.)",
+          "points": 195.0,
+          "conference": "AAC",
+          "region": "South"
+        },
+        {
           "rank": 4,
-          "name": "Trinity Western (B.C.)",
-          "points": 500.0,
+          "name": "College of Idaho",
+          "points": 227.0,
           "conference": "Cascade",
           "region": "West"
         },
         {
           "rank": 5,
-          "name": "Marian (Ind.)",
-          "points": 484.0,
-          "conference": "Crossroads",
-          "region": "Great Lakes"
+          "name": "Park (Mo.)",
+          "points": 233.0,
+          "conference": "The Heart",
+          "region": "South Central"
         },
         {
           "rank": 6,
-          "name": "Southern Oregon",
-          "points": 474.0,
-          "conference": "Cascade",
-          "region": "West"
+          "name": "Haskell",
+          "points": 269.0,
+          "conference": "Continental",
+          "region": "South Central"
         },
         {
           "rank": 7,
-          "name": "Milligan (Tenn.)",
-          "points": 464.0,
-          "conference": "AAC",
-          "region": "South"
-        },
-        {
-          "rank": 8,
-          "name": "College of Idaho",
-          "points": 419.0,
-          "conference": "Cascade",
-          "region": "West"
-        },
-        {
-          "rank": 9,
-          "name": "Embry-Riddle (Ariz.)",
-          "points": 398.0,
+          "name": "The Master's (Calif.)",
+          "points": 283.0,
           "conference": "GSAC",
           "region": "West"
         },
         {
+          "rank": 8,
+          "name": "Marian (Ind.)",
+          "points": 295.0,
+          "conference": "Crossroads",
+          "region": "Great Lakes"
+        },
+        {
+          "rank": 9,
+          "name": "Madonna (Mich.)",
+          "points": 300.0,
+          "conference": "WHAC",
+          "region": "Great Lakes"
+        },
+        {
           "rank": 10,
           "name": "Tennessee Southern",
-          "points": 391.0,
+          "points": 302.0,
           "conference": "SSAC",
           "region": "South"
         },
         {
           "rank": 11,
-          "name": "Park (Mo.)",
-          "points": 387.0,
-          "conference": "The Heart",
-          "region": "South Central"
+          "name": "Goshen (Ind.)",
+          "points": 352.0,
+          "conference": "Crossroads",
+          "region": "Great Lakes"
         },
         {
           "rank": 12,
-          "name": "Indiana Wesleyan",
-          "points": 362.0,
-          "conference": "Crossroads",
-          "region": "Great Lakes"
-        },
-        {
-          "rank": 13,
-          "name": "Mid-America Christian (Okla.)",
-          "points": 343.0,
-          "conference": "SAC",
-          "region": "South Central"
-        },
-        {
-          "rank": 14,
-          "name": "Goshen (Ind.)",
-          "points": 321.0,
-          "conference": "Crossroads",
-          "region": "Great Lakes"
-        },
-        {
-          "rank": 15,
-          "name": "St. Francis (Ill.)",
-          "points": 292.0,
-          "conference": "Chicagoland",
-          "region": "Midwest"
-        },
-        {
-          "rank": 16,
-          "name": "Oklahoma City",
-          "points": 290.0,
-          "conference": "SAC",
-          "region": "South Central"
-        },
-        {
-          "rank": 17,
-          "name": "Dordt (Iowa)",
-          "points": 256.0,
-          "conference": "GPAC",
-          "region": "Midwest"
-        },
-        {
-          "rank": 18,
-          "name": "Corban (Ore.)",
-          "points": 255.0,
+          "name": "Southern Oregon",
+          "points": 358.0,
           "conference": "Cascade",
           "region": "West"
         },
         {
-          "rank": 19,
-          "name": "Rio Grande (Ohio)",
-          "points": 233.0,
-          "conference": "River States",
-          "region": "Great Lakes"
+          "rank": 13,
+          "name": "Embry-Riddle (Ariz.)",
+          "points": 384.0,
+          "conference": "GSAC",
+          "region": "West"
         },
         {
-          "rank": 20,
+          "rank": 14,
+          "name": "Corban (Ore.)",
+          "points": 419.0,
+          "conference": "Cascade",
+          "region": "West"
+        },
+        {
+          "rank": 15,
           "name": "Saint Mary (Kan.)",
-          "points": 214.0,
+          "points": 456.0,
           "conference": "KCAC",
           "region": "South Central"
         },
         {
-          "rank": 21,
-          "name": "IU East (Ind.)",
-          "points": 208.0,
-          "conference": "River States",
-          "region": "Great Lakes"
-        },
-        {
-          "rank": 22,
-          "name": "Cornerstone (Mich.)",
-          "points": 194.0,
-          "conference": "WHAC",
-          "region": "Great Lakes"
-        },
-        {
-          "rank": 23,
+          "rank": 16,
           "name": "Eastern Oregon",
-          "points": 185.0,
+          "points": 477.0,
           "conference": "Cascade",
           "region": "West"
         },
         {
-          "rank": 24,
-          "name": "Haskell",
-          "points": 126.0,
-          "conference": "Continental",
+          "rank": 17,
+          "name": "Mid-America Christian (Okla.)",
+          "points": 480.0,
+          "conference": "SAC",
           "region": "South Central"
         },
         {
-          "rank": 25,
-          "name": "Taylor (Ind.)",
-          "points": 117.0,
+          "rank": 18,
+          "name": "Oklahoma City",
+          "points": 484.0,
+          "conference": "SAC",
+          "region": "South Central"
+        },
+        {
+          "rank": 19,
+          "name": "Indiana Wesleyan",
+          "points": 488.0,
           "conference": "Crossroads",
           "region": "Great Lakes"
-        }
-      ]
-    },
-    "f": {
-      "released": "2026-11-10T17:00:00",
-      "page": "https://web4.ustfccca.org/iz/polls-rankings/collection/17860",
-      "week": 5,
-      "teams": [
-        {
-          "rank": 1,
-          "name": "Dordt (Iowa)",
-          "points": 465.0,
-          "conference": "GPAC",
-          "region": "Midwest"
         },
         {
-          "rank": 2,
-          "name": "College of Idaho",
-          "points": 451.0,
-          "conference": "Cascade",
-          "region": "West"
-        },
-        {
-          "rank": 3,
-          "name": "Milligan (Tenn.)",
-          "points": 428.0,
-          "conference": "AAC",
-          "region": "South"
-        },
-        {
-          "rank": 4,
-          "name": "Cornerstone (Mich.)",
-          "points": 425.0,
-          "conference": "WHAC",
-          "region": "Great Lakes"
-        },
-        {
-          "rank": 5,
+          "rank": 20,
           "name": "St. Francis (Ill.)",
-          "points": 408.0,
+          "points": 494.0,
           "conference": "Chicagoland",
           "region": "Midwest"
         },
         {
-          "rank": 6,
+          "rank": 21,
+          "name": "Dordt (Iowa)",
+          "points": 496.0,
+          "conference": "GPAC",
+          "region": "Midwest"
+        },
+        {
+          "rank": 22,
+          "name": "Columbia (Mo.)",
+          "points": 532.0,
+          "conference": "AMC",
+          "region": "South Central"
+        },
+        {
+          "rank": 23,
+          "name": "Rio Grande (Ohio)",
+          "points": 541.0,
+          "conference": "River States",
+          "region": "Great Lakes"
+        },
+        {
+          "rank": 24,
+          "name": "Taylor (Ind.)",
+          "points": 552.0,
+          "conference": "Crossroads",
+          "region": "Great Lakes"
+        },
+        {
+          "rank": 25,
+          "name": "Cornerstone (Mich.)",
+          "points": 564.0,
+          "conference": "WHAC",
+          "region": "Great Lakes"
+        },
+        {
+          "rank": 26,
+          "name": "Northwest (Wash.)",
+          "points": 573.0,
+          "conference": "Cascade",
+          "region": "West"
+        },
+        {
+          "rank": 27,
+          "name": "Montreat (N.C.)",
+          "points": 601.0,
+          "conference": "AAC",
+          "region": "South"
+        },
+        {
+          "rank": 28,
+          "name": "Doane (Neb.)",
+          "points": 635.0,
+          "conference": "GPAC",
+          "region": "Midwest"
+        },
+        {
+          "rank": 29,
+          "name": "IU East (Ind.)",
+          "points": 637.0,
+          "conference": "River States",
+          "region": "Great Lakes"
+        },
+        {
+          "rank": 30,
+          "name": "Rocky Mountain (Mont.)",
+          "points": 658.0,
+          "conference": "Frontier",
+          "region": "West"
+        },
+        {
+          "rank": 31,
+          "name": "Benedictine (Kan.)",
+          "points": 718.0,
+          "conference": "The Heart",
+          "region": "South Central"
+        },
+        {
+          "rank": 32,
+          "name": "Our Lady of the Lake (Texas)",
+          "points": 792.0,
+          "conference": "Red River",
+          "region": "South Central"
+        },
+        {
+          "rank": 33,
+          "name": "Ave Maria (Fla.)",
+          "points": 796.0,
+          "conference": "Sun Conference",
+          "region": "South"
+        },
+        {
+          "rank": 34,
+          "name": "Simpson (Calif.)",
+          "points": 1082.0,
+          "conference": "Cal Pac",
+          "region": "West"
+        },
+        {
+          "rank": 35,
+          "name": "Warner Pacific (Ore.)",
+          "points": 1113.0,
+          "conference": "CCC (Cascade Collegiate)",
+          "region": "West"
+        },
+        {
+          "rank": 36,
+          "name": "Wiley (Texas)",
+          "points": 1194.0,
+          "conference": "HBCUAC",
+          "region": "South Central"
+        }
+      ]
+    },
+    "f": {
+      "released": "2026-11-23T15:00:00",
+      "page": "https://web4.ustfccca.org/iz/polls-rankings/collection/17861",
+      "week": 99,
+      "teams": [
+        {
+          "rank": 1,
+          "name": "College of Idaho",
+          "points": 74.0,
+          "conference": "Cascade",
+          "region": "West"
+        },
+        {
+          "rank": 2,
+          "name": "Dordt (Iowa)",
+          "points": 107.0,
+          "conference": "GPAC",
+          "region": "Midwest"
+        },
+        {
+          "rank": 3,
+          "name": "Cornerstone (Mich.)",
+          "points": 163.0,
+          "conference": "WHAC",
+          "region": "Great Lakes"
+        },
+        {
+          "rank": 4,
+          "name": "St. Francis (Ill.)",
+          "points": 204.0,
+          "conference": "Chicagoland",
+          "region": "Midwest"
+        },
+        {
+          "rank": 5,
           "name": "Grace (Ind.)",
-          "points": 387.0,
+          "points": 208.0,
+          "conference": "Crossroads",
+          "region": "Great Lakes"
+        },
+        {
+          "rank": 6,
+          "name": "Taylor (Ind.)",
+          "points": 319.0,
           "conference": "Crossroads",
           "region": "Great Lakes"
         },
         {
           "rank": 7,
-          "name": "The Master's (Calif.)",
-          "points": 377.0,
-          "conference": "GSAC",
-          "region": "West"
+          "name": "Milligan (Tenn.)",
+          "points": 320.0,
+          "conference": "AAC",
+          "region": "South"
         },
         {
           "rank": 8,
-          "name": "Embry-Riddle (Ariz.)",
-          "points": 357.0,
-          "conference": "GSAC",
+          "name": "Lewis-Clark State (Idaho)",
+          "points": 330.0,
+          "conference": "Cascade",
           "region": "West"
         },
         {
           "rank": 9,
-          "name": "Taylor (Ind.)",
-          "points": 343.0,
+          "name": "Indiana Wesleyan",
+          "points": 348.0,
           "conference": "Crossroads",
           "region": "Great Lakes"
         },
         {
           "rank": 10,
-          "name": "Benedictine (Kan.)",
-          "points": 327.0,
-          "conference": "The Heart",
-          "region": "South Central"
+          "name": "Eastern Oregon",
+          "points": 357.0,
+          "conference": "Cascade",
+          "region": "West"
         },
         {
           "rank": 11,
-          "name": "Indiana Wesleyan",
-          "points": 304.0,
-          "conference": "Crossroads",
-          "region": "Great Lakes"
+          "name": "Embry-Riddle (Ariz.)",
+          "points": 366.0,
+          "conference": "GSAC",
+          "region": "West"
         },
         {
           "rank": 12,
-          "name": "Lewis-Clark State (Idaho)",
-          "points": 300.0,
-          "conference": "Cascade",
-          "region": "West"
-        },
-        {
-          "rank": 13,
-          "name": "Eastern Oregon",
-          "points": 278.0,
-          "conference": "Cascade",
-          "region": "West"
-        },
-        {
-          "rank": 14,
-          "name": "Marian (Ind.)",
-          "points": 255.0,
-          "conference": "Crossroads",
+          "name": "Rio Grande (Ohio)",
+          "points": 428.0,
+          "conference": "River States",
           "region": "Great Lakes"
         },
         {
-          "rank": 15,
-          "name": "Kansas Wesleyan",
-          "points": 246.0,
-          "conference": "KCAC",
-          "region": "South Central"
-        },
-        {
-          "rank": 16,
+          "rank": 13,
           "name": "Cumberlands (Ky.)",
-          "points": 211.0,
+          "points": 443.0,
           "conference": "Mid-South",
           "region": "Great Lakes"
         },
         {
-          "rank": 17,
-          "name": "Olivet Nazarene (Ill.)",
-          "points": 208.0,
-          "conference": "Chicagoland",
-          "region": "Midwest"
+          "rank": 14,
+          "name": "Benedictine (Kan.)",
+          "points": 446.0,
+          "conference": "The Heart",
+          "region": "South Central"
         },
         {
-          "rank": 18,
+          "rank": 15,
           "name": "Oklahoma City",
-          "points": 197.0,
+          "points": 447.0,
           "conference": "SAC",
           "region": "South Central"
         },
         {
-          "rank": 18,
-          "name": "Saint Mary (Kan.)",
-          "points": 197.0,
+          "rank": 16,
+          "name": "SCAD (Ga.)",
+          "points": 464.0,
+          "conference": "Sun Conference",
+          "region": "South"
+        },
+        {
+          "rank": 17,
+          "name": "Kansas Wesleyan",
+          "points": 465.0,
           "conference": "KCAC",
           "region": "South Central"
         },
         {
+          "rank": 18,
+          "name": "Olivet Nazarene (Ill.)",
+          "points": 482.0,
+          "conference": "Chicagoland",
+          "region": "Midwest"
+        },
+        {
+          "rank": 19,
+          "name": "The Master's (Calif.)",
+          "points": 486.0,
+          "conference": "GSAC",
+          "region": "West"
+        },
+        {
           "rank": 20,
-          "name": "Saint Francis (Ind.)",
-          "points": 170.0,
+          "name": "Marian (Ind.)",
+          "points": 510.0,
           "conference": "Crossroads",
           "region": "Great Lakes"
         },
         {
           "rank": 21,
           "name": "Mount Mercy (Iowa)",
-          "points": 159.0,
+          "points": 531.0,
           "conference": "The Heart",
           "region": "Midwest"
         },
         {
-          "rank": 21,
-          "name": "Rio Grande (Ohio)",
-          "points": 159.0,
+          "rank": 22,
+          "name": "Carroll (Mont.)",
+          "points": 549.0,
+          "conference": "Frontier",
+          "region": "West"
+        },
+        {
+          "rank": 23,
+          "name": "Doane (Neb.)",
+          "points": 551.0,
+          "conference": "GPAC",
+          "region": "Midwest"
+        },
+        {
+          "rank": 24,
+          "name": "College of Saint Mary (Neb.)",
+          "points": 562.0,
+          "conference": "GPAC",
+          "region": "Midwest"
+        },
+        {
+          "rank": 25,
+          "name": "Saint Francis (Ind.)",
+          "points": 581.0,
+          "conference": "Crossroads",
+          "region": "Great Lakes"
+        },
+        {
+          "rank": 26,
+          "name": "IU East (Ind.)",
+          "points": 589.0,
           "conference": "River States",
           "region": "Great Lakes"
         },
         {
-          "rank": 23,
+          "rank": 27,
+          "name": "Montreat (N.C.)",
+          "points": 589.0,
+          "conference": "AAC",
+          "region": "South"
+        },
+        {
+          "rank": 28,
+          "name": "Saint Mary (Kan.)",
+          "points": 603.0,
+          "conference": "KCAC",
+          "region": "South Central"
+        },
+        {
+          "rank": 29,
+          "name": "Southern Oregon",
+          "points": 625.0,
+          "conference": "Cascade",
+          "region": "West"
+        },
+        {
+          "rank": 30,
+          "name": "William Carey (Miss.)",
+          "points": 638.0,
+          "conference": "SSAC",
+          "region": "South"
+        },
+        {
+          "rank": 31,
           "name": "Southeastern (Fla.)",
-          "points": 144.0,
+          "points": 647.0,
           "conference": "Sun Conference",
           "region": "South"
         },
         {
-          "rank": 24,
-          "name": "SCAD (Ga.)",
-          "points": 132.0,
-          "conference": "Sun Conference",
-          "region": "South"
+          "rank": 32,
+          "name": "Columbia (Mo.)",
+          "points": 736.0,
+          "conference": "AMC",
+          "region": "South Central"
         },
         {
-          "rank": 25,
-          "name": "College of Saint Mary (Neb.)",
-          "points": 104.0,
-          "conference": "GPAC",
-          "region": "Midwest"
+          "rank": 33,
+          "name": "Texas A&M-Texarkana",
+          "points": 1013.0,
+          "conference": "Red River",
+          "region": "South Central"
+        },
+        {
+          "rank": 34,
+          "name": "Simpson (Calif.)",
+          "points": 1077.0,
+          "conference": "Cal Pac",
+          "region": "West"
+        },
+        {
+          "rank": 35,
+          "name": "Haskell",
+          "points": 1113.0,
+          "conference": "Continental",
+          "region": "South Central"
+        },
+        {
+          "rank": 36,
+          "name": "Dillard (La.)",
+          "points": 1211.0,
+          "conference": "HBCUAC",
+          "region": "South"
         }
       ]
     }
